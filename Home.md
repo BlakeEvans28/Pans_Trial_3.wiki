@@ -4,6 +4,8 @@ Pan's Trial is a two-player tactical card-and-labyrinth game built for ECE 348. 
 
 This wiki is a GitHub-ready documentation bundle for the current project. It is meant to support players, judges, teammates, and future contributors.
 
+Playthrough Video: https://youtu.be/l11MAYjyqTs
+
 ## Start Here
 
 - [Getting Started](Getting-Started)
